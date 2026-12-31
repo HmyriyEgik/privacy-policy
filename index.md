@@ -2,7 +2,7 @@
 
 Дата вступления в силу / Effective Date: 29.10.2026
 
-*Последнее обновление: Ноябрь 2026 г.*
+*Последнее обновление: Декабрь 2026 г.*
 
 Настоящая Политика конфиденциальности описывает, как мобильное приложение **Jiggle Wallpapers** (идентификатор пакета `com.jigglewallpapers.app`, далее — «Приложение») обрабатывает данные пользователей.
 
@@ -23,6 +23,7 @@
 ### 3. Сторонние сервисы в Приложении
 В Приложении используются сторонние SDK, которые обрабатывают данные в соответствии со своими политиками конфиденциальности:
 - **Рекламная сеть Яндекса (Yandex Mobile Ads SDK)** — используется для показа рекламы в Приложении. Политика конфиденциальности Яндекса: https://yandex.ru/legal/confidential/
+- **RuStore Pay SDK (ООО «Много приложений»)** — используется для обработки добровольных встроенных покупок (PRO-статуса) в версии для RuStore. Платёжные данные (включая данные банковских карт) обрабатываются исключительно на стороне платёжного сервиса RuStore и никогда не передаются Приложению. Подробнее: https://www.rustore.ru
 
 ### 4. Использование датчиков и состояния устройства
 - **Акселерометр, гироскоп и датчик гравитации:** Приложение использует показания датчиков движения исключительно в реальном времени для расчёта физической анимации и эффекта 3D-параллакса живых обоев при наклоне или встряхивании смартфона. Данные датчиков никогда не записываются и никуда не передаются.
@@ -46,7 +47,7 @@
 
 # Privacy Policy — Jiggle Wallpapers
 
-*Last updated: November 2026*
+*Last updated: December 2026*
 
 This Privacy Policy describes how the **Jiggle Wallpapers** mobile application (package name `com.jigglewallpapers.app`, hereinafter referred to as the "App") handles user data.
 
@@ -67,6 +68,7 @@ However, the App integrates third-party advertising SDKs that may automatically 
 ### 3. Third-Party Services
 The App uses third-party services that operate under their own privacy policies:
 - **Yandex Mobile Ads SDK** — used to display advertisements within the App. Yandex Privacy Policy: https://yandex.com/legal/confidential/
+- **RuStore Pay SDK (MANY APPLICATIONS LLC)** — used to process optional in-app purchases (PRO status) in the RuStore distribution. Payment details (including bank card information) are processed strictly by RuStore and are never accessible to the App. More info: https://www.rustore.ru
 
 ### 4. Device Sensors and System State
 - **Accelerometer, Gyroscope, and Gravity Sensor:** The App accesses motion sensor data strictly in real time to calculate live wallpaper physics and 3D parallax tilt effects when the device moves. Sensor data is never logged, stored, or transmitted.
